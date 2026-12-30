@@ -1,0 +1,860 @@
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--claro-principal);
+}
+
+
+
+/* Banner Principal */
+.banners {
+    width: 100%;
+    margin-bottom: 40px;
+
+}
+
+/* Área de exibição */
+.banners-container {
+    width: 100%;
+    aspect-ratio: 1920 / 650;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Área que contém os banners */
+.banners-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+
+    transition: transform 0.5s ease-in-out;
+}
+
+
+/* Alterar cada banner */
+.slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Setas */
+.seta-anterior,
+.seta-seguinte {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--marrom-principal);
+    color: var(--claro-principal);
+
+    font-size: 22px;
+    cursor: pointer;
+
+    z-index: 2;
+}
+
+.seta-anterior {
+    left: 20px;
+}
+
+.seta-seguinte {
+    right: 20px;
+}
+
+
+.seta-anterior:hover,
+.seta-seguinte:hover {
+    background-color: var(--preto-principal);
+}
+
+
+/* Indicadores */
+
+.indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 15px;
+}
+
+
+.indicador {
+    width: 12px;
+    height: 12 px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: rgb(255, 0, 0);
+    cursor: pointer;
+}
+
+
+.indicador.ativo {
+    background-color: var(--azul-principal);
+}
+
+
+/* responsividade */
+
+@media (max-width: 768px) {
+
+    .banners.banners-container{
+        aspect-ratio: 4 / 3;
+    }
+
+    .seta-anterior {
+        left: 10px;
+    }
+
+    .seta-seguinte {
+        right: 10px;
+    }
+
+}
+
+
+
+
+/* Cabeçalho */
+
+.cabecalho {
+    background-color: var(--azul-principal);
+    color: var(--claro-principal);
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 5px 40px;
+
+
+    /* Deixar o cabeçalho estático */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header {
+    padding: 10px;
+}
+
+
+
+
+/* Navegação */
+
+.navegacao ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    list-style: none;
+}
+
+.navegacao a {
+    color: var(--claro-principal);
+    text-decoration: none;
+    
+    font-size: 15px;
+}
+
+.navegacao a:hover {
+    background-color: var(--preto-principal);
+    border-radius: 20px;
+}
+
+
+.marca {
+    text-align: center;
+}
+
+.marca img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+
+    
+}
+
+
+/* Área de Pesquisa */
+.pesquisa {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 0px;
+}
+
+.pesquisa input {
+    width: 170px;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    
+}
+
+.pesquisa button {
+    border-radius: 20px;
+    border: none;
+
+}
+
+
+
+/* Conteúdo principal */
+
+
+main {
+    padding: 0;
+}
+
+
+
+/* Boas vindas */
+.boas-vindas h2 {
+    font-size: 40px;
+    text-align: center;
+    color: var(--azul-principal);
+}
+
+.boas-vindas p {
+    font-size: 25px;
+    text-align: center;
+    color: var(--preto-principal);
+}
+
+
+/* ========================== */
+/* PRODUTOS DE NATAL EM DESTAQUE */
+/* ========================== */
+
+#featured-products-christmas {
+    padding: 30px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+#featured-products-christmas .title {
+    color: var(--azul-principal);
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+
+.products-container-christmas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Produtos */
+.product-christmas {
+    background-color: var(--vermelho-principal);
+
+    border-radius: 25px;
+    padding: 20px;
+
+    margin: 0px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-christmas:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 5px 15px var(--preto-claro);
+}
+
+.product-christmas img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+    
+    display: block;
+
+    margin-bottom: 20px;
+
+}
+
+/* Cores dos textos */
+.product-christmas p {
+    color: var(--claro-principal);
+}
+
+.product-christmas b {
+    color: var(--amarelo-claro);
+}
+
+.product-christmas h3 {
+    color: var(--amarelo-claro);
+}
+
+
+
+/* ====================================== */
+/* PRODUTOS DE ACOMPANHAMENTO EM DESTAQUE */
+/* ====================================== */
+
+#featured-products-accompaniments {
+    padding: 30px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+#featured-products-accompaniments .title {
+    color: var(--azul-principal);
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.products-container-accompaniments {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+
+/* Produtos */
+.product-accompaniments {
+    background-color: rgb(255, 252, 248);
+
+    border-radius: 25px;
+    padding: 20px;
+
+    margin: 0px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-accompaniments:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 5px 15px var(--preto-claro);
+}
+
+.product-accompaniments img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+    
+    display: block;
+
+    margin-bottom: 0px;
+
+}
+
+
+.product-accompaniments p {
+    color: var(--preto-principal);
+}
+
+
+
+/* ====================================== */
+/* BEBIDAS EM DESTAQUE */
+/* ====================================== */
+
+#featured-products-drinks {
+    padding: 30px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+#featured-products-drinks .title {
+    color: var(--azul-principal);
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.products-container-drinks {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+
+/* Produtos */
+.product-drinks {
+    background-color: rgb(255, 252, 248);
+
+    border-radius: 25px;
+    padding: 20px;
+
+    margin: 0px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-drinks:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 5px 15px var(--preto-claro);
+}
+
+.product-drinks img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+    
+    display: block;
+
+    margin-bottom: 0px;
+
+}
+
+.product-drinks p {
+    color: var(--preto-principal);
+}
+
+
+
+/* PRECO E DESCRIÇÃO DOS PRODUTOS DE NATAL */
+.preco-christmas {
+    font-size: 16px;
+}
+
+.descricao-christmas {
+    font-size: 12px;
+}
+
+
+/* PRECO E DESCRIÇÃO DOS PRODUTOS DE ACOMPANHAMENTO */
+.preco-accompaniments {
+    font-size: 16px;
+}
+
+
+
+
+/*Rodapé*/
+
+footer {
+    padding: 50px;
+    text-align: center;
+    background-color: var(--azul-principal);
+    color: var(--claro-principal);
+}
+
+
+/*Rotas de cores*/
+
+:root {
+    /* Cores Neutras */
+    --claro-principal: rgb(245, 236, 225);
+    --preto-principal: rgb(42, 42, 42);
+    --preto-escuro: rgb(16, 16, 16);
+    --preto-claro: rgba(0, 0, 0, 0.15);
+    --marrom-principal: rgb(116, 73, 56);
+
+    /* Cores Chamativas Principais */
+    --azul-principal:rgb(13, 111, 167); 
+    --vermelho-principal: rgb(154, 4, 22);
+    --amarelo-principal: rgb(238, 166, 41);
+
+    /* Cores Chamativas Principais */
+    --azul-claro:rgb(63, 173, 236); 
+    --vermelho-claro: rgb(230, 27, 51);
+    --amarelo-claro: rgb(247, 189, 89);
+}
+
+
+
+
+
+
+
+
+
+
+/* ========================== */
+/* PÁGINA DE CARDÁPIO */
+/* ========================== */
+
+.pagina-cardapio {
+    max-width: 1500px;
+    margin: auto;
+    padding: 40px;
+}
+
+
+/* Introdução */
+
+.cardapio-introducao {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.cardapio-introducao h1 {
+    color: var(--azul-principal);
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.cardapio-introducao p {
+    color: var(--preto-principal);
+    font-size: 20px;
+}
+
+
+/* Categorias */
+
+.cardapio-categorias {
+    margin-bottom: 60px;
+}
+
+.cardapio-categorias h2 {
+    color: var(--azul-principal);
+    margin-bottom: 20px;
+}
+
+.categorias-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.categorias-container a {
+    background-color: var(--azul-principal);
+    color: var(--claro-principal);
+
+    text-decoration: none;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    transition: background-color 0.3s;
+}
+
+.categorias-container a:hover {
+    background-color: var(--marrom-principal);
+}
+
+
+/* Seções de produtos */
+
+.cardapio-secao {
+    margin-bottom: 70px;
+    scroll-margin-top: 120px;
+}
+
+.cardapio-secao h2 {
+    color: var(--azul-principal);
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+
+/* Grade de produtos */
+
+.cardapio-produtos {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Cards */
+
+.cardapio-produto {
+    background-color: rgb(255, 252, 248);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.cardapio-produto:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cardapio-produto img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+
+    margin-bottom: 20px;
+}
+
+.cardapio-produto h3 {
+    color: var(--marrom-principal);
+
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.cardapio-preco {
+    color: var(--azul-principal);
+
+    font-size: 18px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.cardapio-descricao {
+    color: var(--preto-principal);
+
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 1000px) {
+
+    .cardapio-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .pagina-cardapio {
+        padding: 20px;
+    }
+
+    .cardapio-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .cardapio-introducao h1 {
+        font-size: 35px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================== */
+/* PÁGINA SOBRE NÓS */
+/* ========================== */
+
+.pagina-about {
+    max-width: 1500px;
+    margin: auto;
+    padding: 40px;
+}
+
+
+/* Introdução */
+
+.about-introducao {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-introducao h1 {
+    color: var(--azul-principal);
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.about-introducao p {
+    color: var(--preto-principal);
+    font-size: 20px;
+}
+
+
+/* Categorias */
+
+.about-categorias {
+    margin-bottom: 60px;
+}
+
+.about-categorias h2 {
+    color: var(--azul-principal);
+    margin-bottom: 20px;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.categorias-container a {
+    background-color: var(--azul-principal);
+    color: var(--claro-principal);
+
+    text-decoration: none;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    transition: background-color 0.3s;
+}
+
+.categorias-container a:hover {
+    background-color: var(--marrom-principal);
+}
+
+
+/* Seções de produtos */
+
+.cardapio-secao {
+    margin-bottom: 70px;
+    scroll-margin-top: 120px;
+}
+
+.cardapio-secao h2 {
+    color: var(--azul-principal);
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+
+/* Grade de produtos */
+
+.cardapio-produtos {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Cards */
+
+.cardapio-produto {
+    background-color: rgb(255, 252, 248);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.cardapio-produto:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cardapio-produto img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: contain;
+
+    margin-bottom: 20px;
+}
+
+.cardapio-produto h3 {
+    color: var(--marrom-principal);
+
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.cardapio-preco {
+    color: var(--azul-principal);
+
+    font-size: 18px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.cardapio-descricao {
+    color: var(--preto-principal);
+
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 1000px) {
+
+    .cardapio-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .pagina-cardapio {
+        padding: 20px;
+    }
+
+    .cardapio-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .cardapio-introducao h1 {
+        font-size: 35px;
+    }
+
+}

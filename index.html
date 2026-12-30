@@ -1,41 +1,459 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Página Inicial</title>
-</head>
-<body>
-  <header>
-    <h1>Bem-vindo à Página Inicial</h1>
-    <nav>
-      <ul>
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <main>
-    <section id="inicio">
-      <h2>Início</h2>
-      <p>Esta é uma página inicial simples feita apenas com HTML puro, sem CSS e sem JavaScript.</p>
-    </section>
+        <title> Henri's Cafe Group | Your coffe is here </title>
 
-    <section id="sobre">
-      <h2>Sobre</h2>
-      <p>Aqui você pode adicionar informações sobre o seu projeto ou servidor.</p>
-    </section>
 
-    <section id="contato">
-      <h2>Contato</h2>
-      <p>Entre em contato pelo e-mail: exemplo@dominio.com</p>
-    </section>
-  </main>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="images/Logotipo/FAVICON-henris-cafe-ALT-menor.png">
 
-  <footer>
-    <p>&copy; 2026 Página Inicial. Todos os direitos reservados.</p>
-  </footer>
-</body>
+        <!-- Ligando o CSS -->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- Ligando o JavaScript -->
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+
+
+        <section class="cabecalho">
+
+
+            <!-- Navegação à esquerda -->
+            <nav class="navegacao">
+                <ul>
+                    <li><b><a href="/">Início</a></b></li>
+
+                    <li><b><a href="/pages/menu.html">Cardápio</a></b></li>
+
+                    <li><b><a href="/pages/about.html">Sobre nós</a></b></li>
+
+                    <li><b><a href="/pages/login.html">Login</a></b></li>
+                </ul>
+            </nav>
+
+
+            <!-- Logo -->
+            <header class="marca">
+                <img src="images/Logotipo/logo-henris-cafe.png">
+            </header>
+
+
+            <!-- Pesquisa à direita -->
+            <form class="pesquisa">
+                <input type="search" placeholder="Buscar Produtos...">
+                <button type="submit">
+                    Search
+                </button>
+            </form>
+
+        </section>
+
+
+
+
+        <!-- Conteúdo Principal -->
+        <main>
+
+
+            <!-- Carrossel de Banners -->
+            <section class="banners">
+                
+                <!-- Área dos banners -->
+                <div class="banners-container">
+
+                    <div class="banners-slides">
+
+                        <!-- Banner 1 -->
+                        <div class="slide">
+                            <img 
+                                src="images/Designs/Banner-Site-Primeiro-Pedido-25-desconto.png"
+                                alt="Promoção de 25% de desconto da Henri's Cafe"
+                            >
+                        </div>
+
+                        <!-- Banner 2 -->
+                        <div class="slide">
+                            <img 
+                                src="images/Designs/Banner-Site-Promoção-Natal-4-bebidas.png"
+                                alt="Promoção de 25% de desconto da Henri's Cafe"
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <!-- Botão de voltar -->
+                    <button class="seta-anterior" type="button" aria-label="Banner anterior">
+                        &#10094;
+                    </button>
+
+                    <!-- Botão de avançar -->
+                    <button class="seta-seguinte" type="button" aria-label="Banner seguinte">
+                        &#10095;
+                    </button>
+
+                </div>
+
+
+                <!-- Indicadores -->
+                 <div class="indicadores">
+                    
+                    <button class="indicador ativo" type="button" aria-label="Prosseguir para o banner seguinte"></button>
+
+                    <button class="indicador" type="button" aria-label="Prosseguir o banner seguinte"></button>
+
+                 </div>
+
+            </section>
+
+
+            <!-- Boas vindas -->
+            <section  class="boas-vindas" id="welcome">
+                <h2> Bem-Vindo à Henri's Cafe! </h2>
+                <p> Descubra nossos cafés, bebidas e acompanhamentos. </p>
+            </section>
+
+
+            <!-- Produtos de Natal -->
+            <section id="featured-products-christmas">
+
+
+                <!-- Título -->
+                <h2 class="title"> 
+                    Nossos destaques de Natal
+                </h2>
+
+
+                <div class="background-drinks-christmas">
+
+
+                <!-- Container dos produtos -->
+                <div class="products-container-christmas">
+
+
+                    <!-- Produto 1 -->
+                    <article class="product-christmas">
+
+                        <!-- Hoccollate Natal -->
+                        <img src="images/Assets/Bebidas/Natal/Hoccolatte-De-Natal-HENRIS-CAFE.png"
+                             alt="Hoccollate Natalino">
+
+                        <!-- Nome do produto -->
+                        <h3 class="name-product-christmas"> Hoccolatte Natalino </h3>
+
+                        <!-- Preço do produto -->
+                        <p class="preco-christmas"> A partir de <b> R$ 21,90 </b> </p>
+
+                        <!-- Descrição do produto -->
+                        <p class="descricao-christmas"> Hoccolatte na base de café, calda de chocolate
+                        belga com gelo, leite e chantilly </p>
+
+                    </article>
+
+
+                    <!-- Produto 2 -->
+                    <article class="product-christmas">
+
+                        <!-- Super Strawberry Natalino -->
+                        <img src="images/Assets/Bebidas/Natal/Super-Strawberry-De-Natal-HENRIS-CAFE.png"
+                             alt="Super Strawberry Natalino">
+
+                        <!-- Nome do produto -->
+                        <h3 class="name-product-christmas"> Super Strawberry Natalino </h3>
+
+                        <!-- Preço do produto -->
+                        <p class="preco-christmas"> A partir de  <b> R$ 21,90 </b> </p>
+
+                        <!-- Descrição do produto -->
+                        <p class="descricao-christmas"> Super Strawberry na base de leite de morango, calda de morango
+                        com gelo, morango picados e chantilly </p>
+
+                    </article>
+
+
+                    <!-- Produto 3 -->
+                    <article class="product-christmas">
+
+                        <!-- Super Choco Banana Natalino -->
+                         <img src="images/Assets/Bebidas/Natal/Super-Banana-Choco-De-Natal-HENRIS-CAFE.png"
+                              alt="Super Choco de Banana Natalino">
+
+                        <!-- Nome do produto -->
+                        <h3 class="name-product-christmas"> Super Choco Banana Natalino </h3>
+
+                        <!-- Preço do produto -->
+                        <p class="preco-christmas"> A partir de  <b> R$ 21,90 </b> </p>
+
+                        <!-- Descrição do produto -->
+                        <p class="descricao-christmas"> Super Choco Banana na base de leite de banana, chocolate belga
+                        com gelo, bananas picadas e chantilly </p>
+
+                    </article>
+
+
+                    <!-- Produto 4 -->
+                    <article class="product-christmas">
+
+                        <!-- Super Choco Strawberry Natalino -->
+                        <img src="images/Assets/Bebidas/Natal/Choco-De-Strawberry-De-Natal-HENRIS-CAFE.png"
+                             alt="Super Choco Strawberry Natalino">
+
+                        <!-- Nome do produto -->
+                        <h3 class="name-product-christmas"> Super Choco Strawberry Natalino </h3>
+
+                        <!-- Preço do produto -->
+                        <p class="preco-christmas"> A partir de  <b> R$ 21,90 </b> </p>
+
+                        <!-- Descrição do produto -->
+                        <p class="descricao-christmas"> Super Choco Strawberry na base de leite de morango, chocolate belga,
+                        com gelo e chantilly </p>
+
+                    </article>
+
+                </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Bebidas em Destaque -->
+            <section id="featured-products-drinks">
+
+
+                <!-- Título -->
+                <h2 class="title">
+                    Bebidas em Destaque
+                </h2>
+
+
+                <!-- Container de produtos -->
+                <div class="products-container-drinks">
+
+
+                    <!-- Produto 1 -->
+                    <article class="product-drinks">
+
+                    <!-- coxinha -->
+                    <img src="images/Assets/Bebidas/Padrões/Chocolate-Mint-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Chocolate Mint Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 2 -->
+                    <article class="product-drinks">
+
+                    <!-- Croissant de presunto e queijo -->
+                    <img src="images/Assets/Bebidas/Padrões/Vanilla-Hot-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Vanilla Hot Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 3 -->
+                    <article class="product-drinks">
+
+                    <!-- Esfirra de Presunto e Queijo -->
+                    <img src="images/Assets/Bebidas/Padrões/Dark-Hot-Chocolate-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Dark Hot Chocolate Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 4 -->
+                    <article class="product-drinks">
+
+                    <!-- Pão de Queijo recheado com catupiry -->
+                    <img src="images/Assets/Bebidas/Padrões/Chocolate-Branco-Hot-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Chocolate Branco Hot Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 5 -->
+                    <article class="product-drinks">
+
+                    <!-- Empada de Frango com Requeijão -->
+                    <img src="images/Assets/Bebidas/Padrões/Caramelo-Macchiato-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Macchiato Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 6 -->
+                    <article class="product-drinks">
+
+                    <!-- Misto Quente -->
+                    <img src="images/Assets/Bebidas/Padrões/Paçocão-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Paçocão Henri's Cafe </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-drinks"> A partir de <b> R$ 22,90 </b> </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <section id="featured-products-accompaniments">
+
+
+                <!-- Título -->
+                <h2 class="title">
+                    Nossos Acompanhamentos
+                </h2>
+
+
+                <!-- Container de produtos -->
+                <div class="products-container-accompaniments">
+
+
+                    <!-- Produto 1 -->
+                    <article class="product-accompaniments">
+
+                    <!-- coxinha -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Coxinha-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Coxinha de Frango </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 9,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 2 -->
+                    <article class="product-accompaniments">
+
+                    <!-- Croissant de presunto e queijo -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Croissant-Presunto-Queijo-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Croissant de Presunto e Queijo </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 10,50 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 3 -->
+                    <article class="product-accompaniments">
+
+                    <!-- Esfirra de Presunto e Queijo -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Esfiha-Presunto-Queijo-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Esfiha de Presunto e Queijo </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 9,50 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 4 -->
+                    <article class="product-accompaniments">
+
+                    <!-- Pão de Queijo recheado com catupiry -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Pão-De-Queijo-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Pão de Queijo (Recheado com Catupiry) </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 7,50 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 5 -->
+                    <article class="product-accompaniments">
+
+                    <!-- Empada de Frango com Requeijão -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Empada-Frango-Requeijao-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Empada de Frango com Requeijão </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 8,90 </b> </p>
+
+                    </article>
+
+
+
+                    <!-- Produto 6 -->
+                    <article class="product-accompaniments">
+
+                    <!-- Misto Quente -->
+                    <img src="images/Assets/Acompanhamentos/Salgados/Misto-Quente-Presunto-Queijo-HENRIS-CAFE.png">
+
+                    <!-- Nome do produto -->
+                     <h3> Misto Quente </h3>
+
+                    <!-- Preço do produto -->
+                    <p class="preco-accompaniments"> A partir de <b> R$ 6,50 </b> </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Rodapé -->
+        <footer>
+            <img class="logo" src="images/Logotipo/FAVICON-henris-cafe.png" >
+            <p> &copy; 2026 Henri's Cafe Group. Todos os direitos reservados. </p>
+        </footer>
+
+    </body>
 </html>
